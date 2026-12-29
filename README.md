@@ -6,6 +6,9 @@ Backend developer on the Gold Coast, moving into AI engineering. I mostly write 
 
 | Project | What it shows |
 |---|---|
+| [mtg-rules-rag](https://github.com/darthjeditt/mtg-rules-rag) | Question answering over the Magic: The Gathering rules, with hybrid search and cited answers |
+| [nrl-match-predictor](https://github.com/darthjeditt/nrl-match-predictor) | A full prediction pipeline: features, Elo ratings, model and API |
+| [nn-from-scratch](https://github.com/darthjeditt/nn-from-scratch) | A neural network in NumPy that reads handwritten digits |
 | [ml-foundations](https://github.com/darthjeditt/ml-foundations) | Regression, trees, k-NN, k-means and PCA in NumPy, checked against scikit-learn |
 
 ### Backend and infrastructure
