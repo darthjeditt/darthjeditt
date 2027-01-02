@@ -6,15 +6,17 @@ Backend developer on the Gold Coast, moving into AI engineering. I mostly write 
 
 | Project | What it shows |
 |---|---|
-| [mtg-rules-rag](https://github.com/darthjeditt/mtg-rules-rag) | Question answering over the Magic: The Gathering rules, with hybrid search and cited answers |
-| [nrl-match-predictor](https://github.com/darthjeditt/nrl-match-predictor) | A full prediction pipeline: features, Elo ratings, model and API |
-| [nn-from-scratch](https://github.com/darthjeditt/nn-from-scratch) | A neural network in NumPy that reads handwritten digits |
+| [support-agent](https://github.com/darthjeditt/support-agent) | A customer support agent with tools, approval by the customer, and 30 evaluation questions |
+| [mtg-rules-rag](https://github.com/darthjeditt/mtg-rules-rag) | Question answering over all 3,118 official Magic rules, measured on 40 real questions |
+| [nrl-match-predictor](https://github.com/darthjeditt/nrl-match-predictor) | Predicts NRL winners, tested on 15 seasons of real results |
+| [nn-from-scratch](https://github.com/darthjeditt/nn-from-scratch) | A neural network in NumPy that reads handwritten digits. [Try it live](https://darthjeditt.github.io/nn-from-scratch/) |
 | [ml-foundations](https://github.com/darthjeditt/ml-foundations) | Regression, trees, k-NN, k-means and PCA in NumPy, checked against scikit-learn |
 
 ### Backend and infrastructure
 
 | Project | What it shows |
 |---|---|
+| [TraisMessengerApp](https://github.com/darthjeditt/TraisMessengerApp) | Private real-time chat with React, Express, Socket.IO and MongoDB |
 | [django-ticket-api](https://github.com/darthjeditt/django-ticket-api) | The whole software lifecycle: requirements, design, decisions, tests, release |
 | [cicd-pipeline-demo](https://github.com/darthjeditt/cicd-pipeline-demo) | Lint, test, build, smoke test and publish with GitHub Actions |
 | [docker-observability-stack](https://github.com/darthjeditt/docker-observability-stack) | An API behind nginx with PostgreSQL, Redis, Prometheus and Grafana |
